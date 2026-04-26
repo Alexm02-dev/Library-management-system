@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Library Management System</title>
+
+<link rel="stylesheet" href="bootstrap.min.css"/>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #1e3c72, #2a5298);
+    color: white;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.container {
+    margin-top: 50px;
+}
+
+.card {
+    padding: 20px;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.1);
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+.btn-custom {
+    background: linear-gradient(to right, green, blue);
+    color: white;
+    border: none;
+    width: 100%;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>Welcome to Library Portal</h1>
+
+<div class="container">
+<div class="row">
+
+    <!-- STUDENT LOGIN -->
+    <div class="col-md-6">
+        <div class="card">
+            <h3>Student Login</h3>
+
+            <form action="Log" method="post">
+
+                <input type="hidden" name="role" value="student">
+
+                <div class="form-group">
+                    <label>Username</label>
+                    <input type="text" name="uname" class="form-control" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" name="pwd" class="form-control" required>
+                </div>
+
+                <input type="submit" value="Login" class="btn btn-custom mt-2">
+
+            </form>
+        </div>
+    </div>
+
+    <!-- ADMIN / LIBRARIAN LOGIN -->
+    <div class="col-md-6">
+        <div class="card">
+            <h3>Librarian Login</h3>
+
+            <form action="Log" method="post">
+
+                <input type="hidden" name="role" value="admin">
+
+                <div class="form-group">
+                    <label>Username</label>
+                    <input type="text" name="uname" class="form-control" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" name="pwd" class="form-control" required>
+                </div>
+
+                <input type="submit" value="Login" class="btn btn-custom mt-2">
+
+            </form>
+        </div>
+    </div>
+
+</div>
+</div>
+
+</body>
+</html>
