@@ -39,7 +39,7 @@ Fines: Records and manages automated fine calculations
 Zero Error Rate in automated fine calculations.
 
 🔧 Installation & Setup
-Clone the repository: git clone https://github.com/your-username/library-management-system.git
+Clone the repository: git clone https://github.com/Alexm02-dev/library-management-system.git
 Database Configuration: Import the MySQL schema provided in the /sql folder.
 Maven Build: Run mvn clean install to handle dependencies.
 Deployment: Deploy the generated .war file to a server like Apache Tomcat.
